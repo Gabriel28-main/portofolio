@@ -1,12 +1,6 @@
 import express from 'express'
 import dotenv from 'dotenv'
 import cors from 'cors'
-import profileRouter from './routes/profileRouter.js'
-import projectRouter from './routes/projectRouter.js'
-import skillRouter from './routes/skillRouter.js'
-import experienceRouter from './routes/experienceRouter.js'
-import contactRouter from './routes/contactRouter.js'
-
 
 import profileRouter from "./routes/profileRouter.js";
 import projectRouter from "./routes/projectRouter.js";
@@ -40,41 +34,41 @@ app.listen(port, () => {
     console.log(`berjalan di http://localhost:${port}`)
 })
 
-    // app.get('/', (req, res) => {
-    //     res.status(200).json({
-    //         success: true,
-    //         message: `Selamat datang di API Portofolio Dinamis!`
-    //     })
-    // })
+// app.get('/', (req, res) => {
+//     res.status(200).json({
+//         success: true,
+//         message: `Selamat datang di API Portofolio Dinamis!`
+//     })
+// })
 
-    // //endpoint untuk cek status
-    // app.get('api/status', (req, res) => {
-    //     res.status(200).json({
-    //         success: true,
-    //         message: `Server dalam keadaan sehat dan Aktif.`,
-    //         timeStamp: new Date().toISOString()
-    //     })
-    // })
+// //endpoint untuk cek status
+// app.get('api/status', (req, res) => {
+//     res.status(200).json({
+//         success: true,
+//         message: `Server dalam keadaan sehat dan Aktif.`,
+//         timeStamp: new Date().toISOString()
+//     })
+// })
 
-    // app.use((req, res) => {
-    //     res.status(404).json({
-    //         success: false,
-    //         message: 'Endpoint tidak di temukan'
-    //     })
-    // })
+// app.use((req, res) => {
+//     res.status(404).json({
+//         success: false,
+//         message: 'Endpoint tidak di temukan'
+//     })
+// })
 
-    // app.get('/api/biodata', (req, res) => {
-    //     res.status(200).json({
-    //             success: true,
-    //             data: {
-    //                 nama: 'Gabriel Dwi Putra T',
-    //                 kelas: 'XI Backend',
-    //                 cita_cita: 'Orang Kaya',
-    //                 hobi: 'ngoding'
-    //             }
-    //     })
-    // })
+// app.get('/api/biodata', (req, res) => {
+//     res.status(200).json({
+//             success: true,
+//             data: {
+//                 nama: 'Gabriel Dwi Putra T',
+//                 kelas: 'XI Backend',
+//                 cita_cita: 'Orang Kaya',
+//                 hobi: 'ngoding'
+//             }
+//     })
+// })
 
-    app.listen(port, () => {
+app.listen(port, () => {
     console.log(`wets, jalan jalan ke http://localhost:${port}`)
 })

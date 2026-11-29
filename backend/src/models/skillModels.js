@@ -1,21 +1,16 @@
-<<<<<<< HEAD
-import db from "../config/db.js"
-
-=======
-import db from "../config/db.js";
->>>>>>> d02ce22dd07233d0aa9656919d61604b56fc4c9f
+import db from '../config/db.js'
 
 const getAllSkill = async () => {
     const [rows] = await db.query('SELECT * FROM skills ORDER BY category, name')
     return rows
 }
 
- const getSkillById = async (id) => {
+const getSkillById = async (id) => {
     const [rows] = await db.query('SELECT * FROM skills WHERE id = ?', [id])
     return rows
 }
 
- const addSkill = async (data) => {
+const addSkill = async (data) => {
     const { name, category, level, icon } = data
     const [result] = await db.execute(
         'INSERT INTO skills (name, category, level, icon) VALUES (?, ?, ?, ?)',
