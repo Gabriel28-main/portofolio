@@ -102,7 +102,7 @@ const login = async (req, res) => {
         const secret = process.env.JWT_SECRET
         const expiresIn = process.env.JWT_EXPIRES_IN
 
-        const token = jwt.sign(payload, secret, { expiresIn     })
+        const token = jwt.sign(payload, secret, { expiresIn })
 
         return res.status(200).json({
             success: true,
