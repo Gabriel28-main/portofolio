@@ -13,13 +13,7 @@ export const verifyToken = (req, res, next) => {
 
         const token = authHeader.startsWith('Bearer ') ? authHeader.split(' ')[1] : authHeader
 
-        if (!token) {
-            return res.status(401).json({
-                success: false,
-                message: `format token salah! Gunakanlah format: "Bearer <token>"`
-            })
-        }
-
+            
         const secret = process.env.JWT_SECRET
         const decoded = jwt.verify(token, secret)
 
